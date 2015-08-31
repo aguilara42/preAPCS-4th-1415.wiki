@@ -1,4 +1,4 @@
-Hazing is any act harming the physical or mental well being of another individual, it is bad because it causes cause harm to others. There have been many cases of people harming themselves from others hazing them, in some cases some people have taken their own life due to what others have said to them. Examples of hazing include name calling, punching, or making people eat a lot of food or water.  
+Hazing is any act harming the physical or mental well being of another individual, it is bad because it causes harm to others. There have been many cases of people harming themselves from others hazing them, in some cases some people have taken their own life due to what others have said to them. Examples of hazing include name calling, punching, or making people eat a lot of food or water.  
 
 Hazing may happen is computer science because everyone can code at different levels and some people may understand how to do something better than someone else and insult others who cannot perform as well. This doesn't just happen in computer science  it happens in many other places. As a musician I see this happen a lot based on the playing ability of others.  
 

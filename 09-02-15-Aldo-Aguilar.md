@@ -1,0 +1,5 @@
+Creativity is a way of expressing the imagination in a form for others to experience. Creativity is different for each person and it is never the same from person to person. Creativity makes each person unique and it defines the charter of each person. Without creativity the world wouldn't have innovation, there wouldn't be different languages or art, creativity is necessary to survive and to move forward as a society. 
+
+We can  practice creativity in many ways such as writing, programing, or arts. On a daily basis many people expresses their creativity through clothing, or how they perform a task at work. Creativity also helps people thinking new and different ways. This is what makes people crate things.
+
+A specific process for creativity I use in music is, think of a general out line for a starting point, then I learn a basic way of playing it, next I try playing the phrase in many different ways each nothing alike. Once I find something I like I stick with it, and lastly I master playing it the way I came up with the best.

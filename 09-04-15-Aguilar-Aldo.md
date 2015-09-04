@@ -1,0 +1,1 @@
+I have worked a little with algorithmically art, my experience deals with my studies into the fractal geometry. Fractals are a self repeating pattern made by a function or series of functions. One of the first fractals was the Mandelbrot set within this fractal any possible way of looking further into the fractal will lead to the repatriation of the original fractal. 
